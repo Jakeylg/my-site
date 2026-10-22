@@ -29,7 +29,30 @@
     {"label": "Google Scholar", "url": "https://scholar.google.com/citations?hl=en&user=T3-h6isAAAAJ", "icon": "img/icons/scholar.png"}
   ],
   "publications": [
-        {
+    {
+      "title": "A focus on caging radicals: a catch-and-release mechanism for BODIPY photocages",
+      "authors": "Jiarong Wu, Jake L. Greenfield",
+      "journal": "Chem. Sci.",
+      "year": "2026",
+      "links": [{"label": "DOI", "url": "https://doi.org/10.1039/D6SC90197B"}]
+    },
+    {
+      "title": "N-aminated N-heterocycle based hydrazones as widely tunable photoswitches",
+      "authors": "Alex Buchanan, Rebecca Kerridge, Jorn Steen, Alexander M. Wilmshurst, Daniel Rainer, Finlay Williams, Alexandra Reynolds, Neil Wells, Jiarong Wu, Jake L. Greenfield, Graham Tizzard, Stefano Crespi, George T. Williams",
+      "journal": "ChemRxiv",
+      "year": "2026",
+      "pages": "Preprint",
+      "links": [{"label": "DOI", "url": "https://doi.org/10.26434/chemrxiv.15009959/v1"}]
+    },
+    {
+      "title": "Crossing the Threshold: Using Photostationary States to Control Supramolecular Polymerisation",
+      "authors": "Deepu George, Jiarong Wu, Leo Greb, Vladimir Stepanenko, Aidan Izuagbe, Lutz Nuhn, Frank Würthner, Jake L. Greenfield",
+      "journal": "Angew. Chem. Int. Ed.",
+      "year": "2026",
+      "pages": "e5794634",
+      "links": [{"label": "DOI", "url": "https://doi.org/10.1002/anie.5794634"}]
+    },
+    {
       "title": "Light them up: photoresponsive imine-containing systems",
       "authors": "Jiarong Wu, Jake L. Greenfield",
       "journal": "Chem. Sci.",

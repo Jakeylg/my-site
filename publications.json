@@ -1,5 +1,43 @@
 [
   {
+    "number": 44,
+    "title": "A focus on caging radicals: a catch-and-release mechanism for BODIPY photocages",
+    "authors": [
+      "Jiarong Wu",
+      "Jake L. Greenfield*"
+    ],
+    "journal": "Chem. Sci.",
+    "year": 2026,
+    "doi": "10.1039/D6SC90197B",
+    "publisherUrl": "https://doi.org/10.1039/D6SC90197B",
+    "abstract": "Focusing on the often-overlooked homolytic bond-cleavage mechanism of photocages, Poryvai et al. (Chem. Sci., 2026, https://doi.org/10.1039/D6SC01848C) exploit this pathway to demonstrate the on-demand catch-and-release of radical payloads and apply this platform to radical polymerisation reactions."
+  },
+  {
+    "number": 43,
+    "title": "N-aminated N-heterocycle based hydrazones as widely tunable photoswitches",
+    "authors": [
+      "Alex Buchanan",
+      "Rebecca Kerridge",
+      "Jorn Steen",
+      "Alexander M. Wilmshurst",
+      "Daniel Rainer",
+      "Finlay Williams",
+      "Alexandra Reynolds",
+      "Neil Wells",
+      "Jiarong Wu",
+      "Jake L. Greenfield",
+      "Graham Tizzard",
+      "Stefano Crespi",
+      "George T. Williams"
+    ],
+    "journal": "ChemRxiv",
+    "year": 2026,
+    "pages": "Preprint",
+    "doi": "10.26434/chemrxiv.15009959/v1",
+    "publisherUrl": "https://chemrxiv.org/doi/abs/10.26434/chemrxiv.15009959/v1",
+    "abstract": "Photoswitches based on E/Z isomerism around a C=N bond have found wide-reaching applications in materials science and biology. Herein, we report a new class of hydrazone photoswitch based on aminated nitrogen heterocycles, the N-aminated N-heterocyclic hydrazones (NaNs). These photoswitches can be synthesised in a single step, achieve near quantitative photoswitching, offer visible light (470 nm) response, have thermal half-lives of up to 958 hours at room temperature and quantum yields of up to 70%. We have investigated the impact of different structural features on switch properties by studying a library of 30 derivatives with varied N-amino N-heterocyclic components and varied aldehyde components. These have been extensively studied in the solution and solid state, towards understanding structure-activity relationships for rational NaN photoswitch design. The stability of the metastable state facilitated the growth of the Z-isomer crystals for an anthracene derived NaN, and we observed both E/Z isomerisation and dimerisation of the anthracene, depending on irradiation duration. Furthermore, we demonstrate a member of the library undergoes E→Z photoisomerisation in the solid state, displaying single crystal to single crystal switching. We anticipate that the simple synthesis of these compounds, combined with their tuneable properties, will ensure that they find widespread application across numerous fields."
+  },
+  {
     "number": 42,
     "title": "Crossing the Threshold: Using Photostationary States to Control Supramolecular Polymerisation",
     "authors": [
