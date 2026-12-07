@@ -23,6 +23,21 @@
   <link rel="icon" type="image/png" href="favicon.png?v=2">
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css?v=4">
+  <style>
+    .grants { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--border); scroll-margin-top: 5rem; }
+    .grants h2 { margin-bottom: 1rem; }
+    .grants details { border-bottom: 1px solid var(--border); }
+    .grants summary { padding: .66rem .25rem; color: var(--text); cursor: pointer; font-weight: 650; }
+    .grants summary::marker { color: var(--blue); }
+    .grants summary:hover { color: var(--blue); }
+    .grants ul { list-style: none; margin: 0 0 .75rem; padding: 0 0 0 1.25rem; }
+    .grants li { max-width: 80ch; margin: 0; padding: .45rem 0 .75rem; }
+    .grants li + li { border-top: 1px solid var(--border); padding-top: .75rem; }
+    .grants h3 { margin: 0; font-size: 1.05rem; line-height: 1.45; }
+    .grants a { text-decoration: underline; text-underline-offset: .16em; }
+    .grants p { margin: .28rem 0 0; }
+    .grants .grant-terms { color: var(--muted); font-size: .91rem; }
+  </style>
 </head>
 <body>
   <div id="site-header"></div>
@@ -37,11 +52,11 @@
       <p>Funding for specific projects, when available, will be advertised on the website. Exceptionally qualified applicants are invited to get in touch at any time. Include a CV and cover letter mentioning fellowship funding agencies you might apply to. Please also state the names of two or three referees who would be willing to provide a recommendation letter on your behalf.</p>
       <p>It is possible to host scholars funded by the <a href="https://www.humboldt-foundation.de">Alexander von Humboldt foundation (i.e., Feodor Lynen Fellows)</a> in our group.</p>
 
-      <h2>PhD Positions</h2>
+      <h2 id="phd-positions" style="scroll-margin-top:5rem">PhD Positions</h2>
       <p>PhD positions are available each year. Get in touch as early as possible. An application should consist of your CV, a cover letter, and the names of two referees who will be able to provide a recommendation letter. You may wish to provide an outline as to how you believe you can contribute to the group and the area of our work that interests you the most. Due to the large volume of interest in PhD positions, it is highly recommended that you provide a non-ChatGPT generated reason as why you wish to study for a PhD, why our group in particular, and potential ideas on projects you would like to work on.</p>
 
       <h3>February 2026: Potential PhD positions for 2026</h3>
-      <p>Projects are expected in: (1) light-responsive macromolecules; (2) light-responsive chiral systems; and (3) light-driven systems chemistry. Please get in touch as soon as possible for additional information. We strongly encourage applicants from the EU, USA, and China. <a href="https://www.findaphd.com/phds/project/helios-helical-out-of-equilibrium-systems-exploring-light-induced-structural-distortions/?p202020">View the HeliOS PhD project details</a>.</p>
+      <p>Projects are expected in: (1) light-responsive macromolecules; (2) light-responsive chiral systems; and (3) light-driven systems chemistry. Please get in touch as soon as possible for additional information. We strongly encourage applicants from the EU, USA, and China. We welcome PhD enquiries about <a href="https://cordis.europa.eu/project/id/101219239">HeliOS</a>, our ongoing ERC-funded project on light-responsive molecular helices. <a href="https://www.findaphd.com/phds/project/helios-helical-out-of-equilibrium-systems-exploring-light-induced-structural-distortions/?p202020">View the HeliOS PhD project details</a>.</p>
 
       <h2>Masters Theses and Internships</h2>
       <p>Projects are available for Masters-level students. Specific projects will be discussed in person to tailor goals to your interests.</p>
@@ -55,6 +70,115 @@
         <a class="btn btn-red" href="contact.html">Contact</a>
         <a class="btn btn-gray" href="publications.html">See our work</a>
       </div>
+
+      <section id="funding" class="grants" aria-labelledby="grants-heading">
+        <h2 id="grants-heading">Grants and fellowships</h2>
+        <details id="international">
+          <summary>General international</summary>
+          <ul>
+            <li>
+              <h3><a href="https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/world-leading-scholarships-student-led/">St Leonard’s College World-Leading Doctoral Scholarships</a></h3>
+              <p class="grant-terms">PhD · Fees and stipend</p>
+              <p>Propose your own chemistry project with a St Andrews supervisor. Applicants from any country can apply. Submit your PhD application first, then apply for the student-led scholarship.</p>
+            </li>
+            <li>
+              <h3><a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships">Marie Skłodowska-Curie European Postdoctoral Fellowships</a></h3>
+              <p class="grant-terms">Postdoctoral · 1–2 years</p>
+              <p>Develop a proposal with a UK host. Researchers of any nationality can apply. Normally you must have spent no more than 12 of the 36 months before the deadline living in the UK or carrying out your main work or studies here. Research experience limits also apply.</p>
+            </li>
+            <li>
+              <h3><a href="https://royalsociety.org/grants/newton-international/">Newton International Fellowships</a></h3>
+              <p class="grant-terms">Postdoctoral · 2 years</p>
+              <p>For early-career researchers based outside the UK who want to develop a project with a UK sponsor. Check the Royal Society’s citizenship, mobility and postdoctoral experience rules before approaching a sponsor.</p>
+            </li>
+            <li>
+              <h3><a href="https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarship/">Commonwealth PhD Scholarships</a></h3>
+              <p class="grant-terms">PhD · Fees, stipend and travel</p>
+              <p>For applicants from eligible Commonwealth countries who could not otherwise fund a UK PhD. Explain how the research would benefit your home country and apply through an approved nominator as well as the Commission.</p>
+            </li>
+            <li>
+              <h3><a href="https://www.st-andrews.ac.uk/study-abroad/erasmus/">Erasmus+ traineeships</a></h3>
+              <p class="grant-terms">Research visit · Traineeship grant</p>
+              <p>Studying at a participating European university? Ask its international office whether it can fund a UK lab placement. Agree on a project and dates with us before arranging the traineeship. We normally host visits of at least four months.</p>
+            </li>
+          </ul>
+        </details>
+        <details id="germany">
+          <summary>Germany</summary>
+          <ul>
+            <li>
+              <h3><a href="https://www2.daad.de/ausland/studieren/stipendium/de/70-stipendien-finden-und-bewerben?detail=57556279">DAAD doctoral research grants</a></h3>
+              <p class="grant-terms">Visiting PhD · 1–12 months</p>
+              <p>If you’re doing a doctorate at a German university, DAAD can support a research stay abroad as part of that degree. Agree on a project with your home supervisor and ask us about hosting a visit of at least four months.</p>
+            </li>
+            <li>
+              <h3><a href="https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/feodor-lynen-research-fellowship">Feodor Lynen Research Fellowship</a></h3>
+              <p class="grant-terms">Postdoctoral · 6–24 months</p>
+              <p>Researchers from Germany can take up a fellowship with an eligible overseas host. Our group can host Feodor Lynen fellows. Contact Jake to discuss the project and the host contribution. A separate track serves experienced researchers.</p>
+            </li>
+            <li>
+              <h3><a href="https://www.dfg.de/en/research-funding/funding-opportunities/programmes/individual/walter-benjamin">DFG Walter Benjamin Fellowship</a></h3>
+              <p class="grant-terms">Postdoctoral · Usually up to 2 years</p>
+              <p>Develop an independent project abroad with support from the host institution. Early-career postdocs must meet the DFG’s rules on ties to the German research system and time already spent at the proposed host.</p>
+            </li>
+          </ul>
+        </details>
+        <details id="china">
+          <summary>China</summary>
+          <ul>
+            <li>
+              <h3><a href="https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/china-scholarship-council/">China Scholarship Council–St Andrews Scholarship</a></h3>
+              <p class="grant-terms">PhD or visiting PhD · Fees, living costs and travel</p>
+              <p>For Chinese nationals ordinarily resident in mainland China who intend to return after their studies. It supports a full PhD of up to four years or a 6–24 month visit during a doctorate elsewhere. Apply to St Andrews first, then to the CSC once you receive the University’s letter.</p>
+            </li>
+          </ul>
+        </details>
+        <details id="spain">
+          <summary>Spain</summary>
+          <ul>
+            <li>
+              <h3><a href="https://www.fundacionareces.es/fundacionareces/es/convocatorias/becas-fundacion-ramon-areces-para-estudios-postdoctorales-xxxviii-convocatoria-para-ampliacion-de-estudios-en-el-extranjero-en-ciencias-de-la-vid.html">Fundación Ramón Areces postdoctoral fellowships</a></h3>
+              <p class="grant-terms">Postdoctoral · 1 year</p>
+              <p>For Spanish nationals with a PhD planning their first postdoctoral research stay abroad. The 2026–27 call included chemistry. Applicants need a letter from the overseas host confirming acceptance and that the lab will waive bench fees. Contact Jake to discuss a project before the next round.</p>
+            </li>
+            <li>
+              <h3><a href="https://www.euskadi.eus/gobierno-vasco/-/informacion/ayudas-al-personal-investigador-programa-posdoctoral/">Basque Government Postdoctoral Programme</a></h3>
+              <p class="grant-terms">Postdoctoral · 2 years abroad</p>
+              <p>This regional programme starts with two years at an overseas host before you return to the Basque Country. For the general research track, you must meet the Basque residency rules and arrange a contract with an eligible Basque institution. Discuss the overseas phase with us and your home institution.</p>
+            </li>
+            <li>
+              <h3><a href="https://www.ciencia.gob.es/Convocatorias/2025/JoseCastillejo2025.html">José Castillejo mobility grants</a></h3>
+              <p class="grant-terms">Postdoctoral visit · 3–6 months</p>
+              <p>For early-career researchers who hold a PhD and a full-time teaching or research appointment at an eligible Spanish institution. You keep your home appointment while carrying out a project with an overseas group. The grant contributes to living, travel and relocation costs.</p>
+            </li>
+          </ul>
+        </details>
+        <details id="thailand">
+          <summary>Thailand</summary>
+          <ul>
+            <li>
+              <h3><a href="https://stscholar.nstda.or.th/en-scholarships/">Royal Thai Government Science and Technology Scholarship</a></h3>
+              <p class="grant-terms">PhD · Fees, living costs and travel</p>
+              <p>The overseas doctoral track funds study in priority science and technology fields. Check the annual call with NSTDA to confirm that your chemistry topic and UK host qualify. Scholars return to work at a designated Thai institution after graduation.</p>
+            </li>
+            <li>
+              <h3><a href="https://rgj.trf.or.th/main/guidelines/overseas-travels/">Royal Golden Jubilee PhD Programme</a></h3>
+              <p class="grant-terms">Visiting PhD · Overseas research visit</p>
+              <p>Already hold an RGJ scholarship at a Thai institution? You can propose doing part of your PhD with an overseas co-adviser. Agree on the research with both advisers and obtain programme approval for the visit before travelling.</p>
+            </li>
+          </ul>
+        </details>
+        <details id="united-states">
+          <summary>United States</summary>
+          <ul>
+            <li>
+              <h3><a href="https://www.st-andrews.ac.uk/study/scholarships/scholarships-catalogue/postgraduate-scholarships/fulbright-university-of-st-andrews-award/">Fulbright University of St Andrews Award</a></h3>
+              <p class="grant-terms">Master’s or PhD · Fees and stipend</p>
+              <p>US citizens can seek support for a full-time postgraduate degree in Chemistry. Contact St Andrews about the course before applying through Fulbright. The 2027-entry competition has closed. Check the award page when planning a later application.</p>
+            </li>
+          </ul>
+        </details>
+      </section>
     </div>
   </main>
 
