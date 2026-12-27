@@ -1,5 +1,26 @@
 [
   {
+    "number": 45,
+    "title": "Multistate Imine–Spiropyran Photoswitches",
+    "authors": [
+      "Shuang Xu",
+      "Yidan Li",
+      "Yuanmin Zhang",
+      "Peidong Sun",
+      "Le Yu",
+      "Jake L. Greenfield",
+      "Jiani Ma*",
+      "Yu Fang"
+    ],
+    "journal": "Angew. Chem. Int. Ed.",
+    "year": 2026,
+    "pages": "eanie-26-24147",
+    "doi": "10.1002/anie-26-24147",
+    "publisherUrl": "https://doi.org/10.1002/anie-26-24147",
+    "tocImage": "img/pubs/pub45-toc.webp",
+    "abstract": "Combining an imine photoswitch with a spiropyran gives a molecule that can reach four states from the same starting point by varying the wavelength and timing of irradiation. Electronic substituent effects mainly influence spectral separation and resistance to hydrolysis, while steric effects govern how quickly the system relaxes thermally. These distinct roles provide design criteria for multistate imine-based photoswitches."
+  },
+  {
     "number": 44,
     "title": "A focus on caging radicals: a catch-and-release mechanism for BODIPY photocages",
     "authors": [
