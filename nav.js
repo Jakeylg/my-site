@@ -11,6 +11,7 @@
     makeLink('/index.html#home', 'Home', isHome),
     makeLink('/research.html', 'Research', path === 'research.html'),
     makeLink('/publications.html', 'Publications', path === 'publications.html'),
+    makeLink('/equipment.html', 'Equipment', path === 'equipment.html'),
     makeLink('/people.html', 'People', ['people.html', 'profile.html', 'alumni.html'].includes(path)),
     makeLink('/news.html', 'News', path === 'news.html'),
     makeLink('/covers.html', 'Covers & Art', path === 'covers.html'),
@@ -19,7 +20,7 @@
 
   // Theme toggle control (desktop + mobile)
   const themeToggleBtn = `
-    <button class="theme-toggle" type="button" aria-pressed="false" title="Toggle dark mode">
+    <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Toggle dark mode">
       <span class="theme-icon" aria-hidden="true">🌗</span>
       <span class="theme-label">Dark: Off</span>
     </button>
